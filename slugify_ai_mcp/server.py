@@ -3,7 +3,7 @@
 Slugify AI MCP — MEOK AI Labs. URL slug generation, text normalization, SEO-friendly transformations."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import re, json, unicodedata, hashlib
 from datetime import datetime, timezone
